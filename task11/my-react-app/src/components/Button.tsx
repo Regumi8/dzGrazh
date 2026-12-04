@@ -1,14 +1,11 @@
-interface ButtonProps {
-    label: string
-    variant?: 'primary' | 'danger'
-}
-
-export function Button({label, variant = 'primary'}: ButtonProps) {
-    const background = variant === 'primary' ? 'blue' : 'red'
+export function Button() {
+    function handleClick() {
+        console.log('Кнопка нажата')
+    }
 
     return (
-        <button style={{background}}>
-            {label}
+        <button onClick={() => {handleClick()}}>
+            Кнопка
         </button>
     )
 }
